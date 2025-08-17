@@ -1,0 +1,41 @@
+{
+	"schemaVersion": 1,
+	"id": "redstoneextra",
+	"version": "${version}",
+	"name": "RedstoneExtra",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/redstoneextra/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.redstoneextra.RedstoneExtra"
+		],
+		"client": [
+			"com.redstoneextra.RedstoneExtraClient"
+		]
+	},
+	"mixins": [
+		"redstoneextra.mixins.json",
+		{
+			"config": "redstoneextra.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21.6",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
